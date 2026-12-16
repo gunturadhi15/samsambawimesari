@@ -8,6 +8,8 @@ export const BUSINESS_INFO = {
   name: "Samsam Guling Bawi Mesari",
   shortName: "Bawi Mesari",
   tagline: "Kuliner Tradisional Bali",
+  foundedDate: "2026-05-04",
+  foundedDateLabel: "4 Mei 2026",
   address: {
     street: "Jl. Tukad Badung",
     shortLocation: "Renon, Denpasar",

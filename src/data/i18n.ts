@@ -3,6 +3,8 @@
  * serta kesiapan penambahan Bahasa Inggris (`en`) di kemudian hari.
  */
 
+import { BUSINESS_INFO } from "@/data/business";
+
 export type SupportedLocale = "id" | "en";
 
 export const DEFAULT_LOCALE: SupportedLocale = "id";
@@ -26,24 +28,24 @@ export const siteCopy = {
       openHoursLabel: "Jam Buka",
     },
     about: {
-      heading: "Cita Rasa Kuliner Tradisional Bali",
-      lead: "Samsam Guling Bawi Mesari menghadirkan sajian samsam guling khas Bali di kawasan Renon, Denpasar Selatan—disiapkan untuk Anda yang menginginkan kelezatan kulit renyah, daging berbumbu, dan pelengkap autentik dalam satu porsi.",
-      body: "Mulai dari Porsi Biasa yang praktis hingga Porsi Komplit dan Porsi Pisah dengan sate, urutan, serta kuah hangat, setiap menu disusun agar Anda mudah memilih sesuai selera. Pemesanan terhubung langsung melalui WhatsApp agar Anda dapat berkoordinasi dan menunggu konfirmasi ketersediaan dari tim kami.",
+      heading: "Tentang Kami",
+      lead: `${BUSINESS_INFO.name} berdiri pada tanggal ${BUSINESS_INFO.foundedDateLabel}. Kami menghadirkan makanan khas Bali, yaitu Samsam Guling yang dipadukan dengan bumbu rajang Bali yang medok dan khas Bali.`,
+      body: "Aroma bumbu yang khas dan samsam yang krispi merupakan perpaduan yang sangat pas dan lezat, sehingga hidangan dibuat untuk memberikan pengalaman kuliner yang sederhana tapi berkesan. Hidangan kami cocok untuk dimakan bersama keluarga, nongkrong santai bareng teman, atau hanya sekadar memanjakan lidah dengan kuliner khas Bali.",
       highlights: [
         {
-          title: "Kulit Renyah & Daging Berbumbu",
+          title: "Bumbu Rajang Bali yang Medok",
           detail:
-            "Kombinasi tekstur renyah kulit guling dengan irisan daging samsam dan babi balah.",
+            "Aroma bumbu rajang khas Bali yang medok dipadukan dengan sajian Samsam Guling yang krispi.",
         },
         {
-          title: "Pelengkap Autentik Bali",
+          title: "Sederhana tapi Berkesan",
           detail:
-            "Disajikan bersama sayur, sambal mbe, sate, urutan, hingga kuah balung pada Porsi Pisah.",
+            "Perpaduan rasa yang pas dan lezat untuk pengalaman kuliner khas Bali yang berkesan.",
         },
         {
-          title: "Pesan Praktis via WhatsApp",
+          title: "Cocok untuk Semua Suasana",
           detail:
-            "Pilih menu di web, periksa total pesanan, lalu kirimkan permintaan langsung ke WhatsApp.",
+            "Pas dinikmati bersama keluarga, nongkrong santai bareng teman, maupun sekadar memanjakan lidah.",
         },
       ],
     },

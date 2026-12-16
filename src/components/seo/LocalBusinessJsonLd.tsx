@@ -12,6 +12,7 @@ export function LocalBusinessJsonLd() {
     "@context": "https://schema.org",
     "@type": "Restaurant",
     name: BUSINESS_INFO.name,
+    foundingDate: BUSINESS_INFO.foundedDate,
     url: siteUrl,
     image: `${siteUrl}/assets/hero/hero-samsam-guling.webp`,
     telephone: `+${BUSINESS_INFO.contact.whatsappInternational}`,
