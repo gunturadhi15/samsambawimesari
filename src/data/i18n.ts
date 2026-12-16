@@ -95,7 +95,7 @@ export const siteCopy = {
       directionsButton: "Petunjuk Arah",
       whatsappButton: "Hubungi WhatsApp",
       mapNote:
-        "Peta menampilkan kawasan Jl. Tukad Badung, Renon. Gunakan tombol Petunjuk Arah atau konfirmasi titik akurat via WhatsApp sebelum berangkat.",
+        "Titik peta menampilkan lokasi resmi Samsam Guling Bawi Mesari di Jl. Tukad Badung, Renon. Klik Petunjuk Arah untuk membuka navigasi langsung di Google Maps.",
     },
     cart: {
       title: "Keranjang Pesanan",

@@ -17,7 +17,8 @@ export const BUSINESS_INFO = {
     area: "Renon, Denpasar Selatan",
     city: "Kota Denpasar",
     province: "Bali",
-    full: "Jl. Tukad Badung, Renon, Denpasar Selatan, Kota Denpasar, Bali",
+    postalCode: "80226",
+    full: "Jl. Tukad Badung, Renon, Denpasar Selatan, Kota Denpasar, Bali 80226",
   },
   contact: {
     whatsappLocal: "087761614272",
@@ -35,13 +36,15 @@ export const BUSINESS_INFO = {
   },
   location: {
     /**
-     * Tautan pencarian alamat terverifikasi (Jl. Tukad Badung, Renon).
-     * TODO: Konfirmasi tautan Google Maps pin tepat / koordinat resmi dengan pemilik jika sudah tersedia.
+     * Tautan dan pin Google Maps resmi Samsam Guling Bawi Mesari (terverifikasi pemilik).
      */
-    mapsSearchUrl:
-      "https://www.google.com/maps/search/?api=1&query=Samsam+Guling+Bawi+Mesari+Jl.+Tukad+Badung,+Renon,+Denpasar+Selatan,+Kota+Denpasar,+Bali",
+    mapsSearchUrl: "https://maps.app.goo.gl/bsNPLwHUWLfdwbS48?g_st=iw",
     mapsEmbedUrl:
-      "https://maps.google.com/maps?q=Jl.%20Tukad%20Badung%2C%20Renon%2C%20Denpasar%20Selatan%2C%20Kota%20Denpasar%2C%20Bali&t=&z=15&ie=UTF8&iwloc=&output=embed",
-    pinVerifiedWithOwner: false,
+      "https://maps.google.com/maps?q=SamSam+Guling+Bawi+Mesari,+Jl.+Tukad+Badung,+Renon,+Denpasar+Selatan,+Kota+Denpasar,+Bali+80226&ftid=0x2dd241006618a983:0xd617346b746e471e&t=&z=16&ie=UTF8&iwloc=&output=embed",
+    coordinates: {
+      latitude: -8.6896762,
+      longitude: 115.2381964,
+    },
+    pinVerifiedWithOwner: true,
   },
 } as const;

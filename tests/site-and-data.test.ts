@@ -118,6 +118,16 @@ test("integritas aset galeri, gambar pendukung, info bisnis, dan kamus i18n", ()
   assert.equal(copyId.nav.menu, "Menu");
   assert.equal(copyFallback.nav.menu, "Menu");
   assert.equal(BUSINESS_INFO.foundedDate, "2026-05-04");
+  assert.equal(BUSINESS_INFO.address.postalCode, "80226");
+  assert.equal(BUSINESS_INFO.location.pinVerifiedWithOwner, true);
+  assert.equal(
+    BUSINESS_INFO.location.mapsSearchUrl,
+    "https://maps.app.goo.gl/bsNPLwHUWLfdwbS48?g_st=iw"
+  );
+  assert.match(
+    BUSINESS_INFO.location.mapsEmbedUrl,
+    /ftid=0x2dd241006618a983:0xd617346b746e471e/
+  );
   assert.match(copyId.about.lead, /4 Mei 2026/);
   assert.match(copyId.about.lead, /bumbu rajang Bali/);
   assert.match(copyId.about.body, /nongkrong santai bareng teman/);
