@@ -43,12 +43,12 @@ export function FullMenuSection() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <div className="max-w-xl">
-            <h2
+            <h1
               id="full-menu-heading"
               className="font-serif text-3xl font-semibold tracking-tight text-[#30231E] sm:text-4xl"
             >
               {copy.menuSection.heading}
-            </h2>
+            </h1>
             <p className="mt-3 text-base leading-relaxed text-[#5C4940]">
               {copy.menuSection.subheading}
             </p>
@@ -87,9 +87,9 @@ export function FullMenuSection() {
         {showMakanan ? (
           <div className="space-y-6">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <h3 className="font-serif text-2xl font-semibold text-[#30231E]">
+              <h2 className="font-serif text-2xl font-semibold text-[#30231E]">
                 {copy.menuSection.tabs.makanan}
-              </h3>
+              </h2>
               <span className="text-sm text-[#5C4940]">
                 {makanan.length} pilihan menu
               </span>
@@ -107,9 +107,9 @@ export function FullMenuSection() {
         {showMinuman ? (
           <div className={showMakanan ? "mt-14 space-y-6" : "space-y-6"}>
             <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <h3 className="font-serif text-2xl font-semibold text-[#30231E]">
+              <h2 className="font-serif text-2xl font-semibold text-[#30231E]">
                 {copy.menuSection.tabs.minuman}
-              </h3>
+              </h2>
               <span className="text-sm text-[#5C4940]">
                 {minuman.length} pilihan minuman
               </span>

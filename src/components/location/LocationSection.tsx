@@ -19,12 +19,12 @@ export function LocationSection() {
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
-          <h2
+          <h1
             id="location-heading"
             className="font-serif text-3xl font-semibold tracking-tight text-[#30231E] sm:text-4xl"
           >
             {copy.location.heading}
-          </h2>
+          </h1>
           <p className="mt-3 text-base leading-relaxed text-[#5C4940]">
             {copy.location.subheading}
           </p>
@@ -36,9 +36,9 @@ export function LocationSection() {
           <div className="flex flex-col justify-between rounded-2xl border border-[#30231E]/12 bg-white p-6 shadow-xs sm:p-8 lg:col-span-5">
             <div className="space-y-6">
               <div>
-                <h3 className="font-serif text-2xl font-semibold text-[#30231E]">
+                <h2 className="font-serif text-2xl font-semibold text-[#30231E]">
                   {BUSINESS_INFO.name}
-                </h3>
+                </h2>
               </div>
 
               <div className="flex items-start gap-3.5">

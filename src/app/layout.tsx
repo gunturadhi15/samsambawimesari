@@ -4,6 +4,11 @@ import "./globals.css";
 import { BUSINESS_INFO } from "@/data/business";
 import { CartProvider } from "@/hooks/useCart";
 import { LocalBusinessJsonLd } from "@/components/seo/LocalBusinessJsonLd";
+import { MotionProvider } from "@/components/layout/MotionProvider";
+import { Navbar } from "@/components/navigation/Navbar";
+import { Footer } from "@/components/footer/Footer";
+import { CartDrawer } from "@/components/cart/CartDrawer";
+import { FloatingOrderControls } from "@/components/cart/FloatingOrderControls";
 import { getSiteUrl } from "@/lib/site";
 
 const fraunces = Fraunces({
@@ -24,7 +29,10 @@ const siteUrl = getSiteUrl();
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: `${BUSINESS_INFO.name} — ${BUSINESS_INFO.tagline} di ${BUSINESS_INFO.address.shortLocation}`,
+  title: {
+    default: `${BUSINESS_INFO.name} — ${BUSINESS_INFO.tagline} di ${BUSINESS_INFO.address.shortLocation}`,
+    template: `%s | ${BUSINESS_INFO.name}`,
+  },
   description: `Nikmati kelezatan ${BUSINESS_INFO.name} di ${BUSINESS_INFO.address.street}, ${BUSINESS_INFO.address.area}. Tersedia Porsi Biasa, Porsi Komplit, dan Porsi Pisah. Pesan praktis via WhatsApp.`,
   keywords: [
     BUSINESS_INFO.name,
@@ -75,7 +83,28 @@ export default function RootLayout({
     >
       <body className="min-h-screen bg-[#F8F3E9] text-[#30231E] antialiased selection:bg-[#A94432] selection:text-white">
         <LocalBusinessJsonLd />
-        <CartProvider>{children}</CartProvider>
+        <CartProvider>
+          <MotionProvider>
+            <div className="flex min-h-screen flex-col">
+              <a
+                href="#main-content"
+                className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-[#A94432] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
+              >
+                Langsung ke konten utama
+              </a>
+
+              <Navbar />
+
+              <main id="main-content" className="flex-1">
+                {children}
+              </main>
+
+              <Footer />
+              <CartDrawer />
+              <FloatingOrderControls />
+            </div>
+          </MotionProvider>
+        </CartProvider>
       </body>
     </html>
   );

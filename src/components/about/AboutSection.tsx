@@ -65,12 +65,12 @@ export function AboutSection() {
 
           {/* Kolom Narasi */}
           <div className="lg:col-span-6">
-            <h2
+            <h1
               id="about-heading"
               className="font-serif text-3xl font-semibold tracking-tight text-[#30231E] sm:text-4xl"
             >
               {copy.about.heading}
-            </h2>
+            </h1>
 
             <BalineseDivider className="my-5 !justify-start" />
 
@@ -93,9 +93,9 @@ export function AboutSection() {
                     aria-hidden="true"
                   />
                   <div>
-                    <h3 className="text-sm font-semibold text-[#30231E]">
+                    <h2 className="text-sm font-semibold text-[#30231E]">
                       {item.title}
-                    </h3>
+                    </h2>
                     <p className="mt-1 text-sm text-[#5C4940]">{item.detail}</p>
                   </div>
                 </li>

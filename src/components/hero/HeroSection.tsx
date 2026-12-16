@@ -2,15 +2,17 @@
 
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { Clock, MapPin, ShoppingBag, UtensilsCrossed } from "lucide-react";
 import { BUSINESS_INFO } from "@/data/business";
 import { getSiteCopy } from "@/data/i18n";
 import { useCart } from "@/hooks/useCart";
-import { scrollToSection } from "@/lib/scroll";
 
 const copy = getSiteCopy("id");
 
 export function HeroSection() {
+  const router = useRouter();
   const { openDrawer, totals, isHydrated } = useCart();
 
   const handleOrderClick = () => {
@@ -18,7 +20,7 @@ export function HeroSection() {
       openDrawer();
       return;
     }
-    scrollToSection("menu");
+    router.push("/menu");
   };
 
   return (
@@ -70,13 +72,13 @@ export function HeroSection() {
 
             {/* Tombol CTA utama */}
             <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <a
-                href="#menu"
+              <Link
+                href="/menu"
                 className="inline-flex h-12 items-center justify-center gap-2 rounded-lg bg-[#A94432] px-6 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#8C3526] focus-visible:outline-[#C6A15B]"
               >
                 <UtensilsCrossed className="h-4 w-4" aria-hidden="true" />
                 <span>{copy.hero.ctaMenu}</span>
-              </a>
+              </Link>
 
               <button
                 type="button"

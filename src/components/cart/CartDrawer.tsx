@@ -2,6 +2,7 @@
 
 import React, { useRef } from "react";
 import Image from "next/image";
+import { useRouter } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import {
   MessageCircle,
@@ -17,12 +18,12 @@ import { useCart } from "@/hooks/useCart";
 import { useDialogA11y } from "@/hooks/useDialogA11y";
 import { MAX_ITEM_QUANTITY, MAX_NOTES_LENGTH } from "@/lib/cart";
 import { formatCartTotalSummary, formatRupiah } from "@/lib/format";
-import { scrollToSection } from "@/lib/scroll";
 import { buildWhatsAppOrderUrl } from "@/lib/whatsapp";
 
 const copy = getSiteCopy("id");
 
 export function CartDrawer() {
+  const router = useRouter();
   const {
     isHydrated,
     items,
@@ -50,7 +51,7 @@ export function CartDrawer() {
 
   const handleBackToMenu = () => {
     closeDrawer();
-    scrollToSection("menu");
+    router.push("/menu");
   };
 
   const whatsappUrl = buildWhatsAppOrderUrl(items, notes);

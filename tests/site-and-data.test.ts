@@ -122,3 +122,19 @@ test("integritas aset galeri, gambar pendukung, info bisnis, dan kamus i18n", ()
   assert.match(copyId.about.lead, /bumbu rajang Bali/);
   assert.match(copyId.about.body, /nongkrong santai bareng teman/);
 });
+
+test("setiap menu navigasi utama memiliki halaman rute Next.js App Router masing-masing", () => {
+  const appDir = path.resolve(import.meta.dirname, "..", "src", "app");
+  for (const routeFile of [
+    "page.tsx",
+    path.join("menu", "page.tsx"),
+    path.join("tentang-kami", "page.tsx"),
+    path.join("lokasi", "page.tsx"),
+  ]) {
+    assert.equal(
+      existsSync(path.join(appDir, routeFile)),
+      true,
+      `Halaman rute tidak ditemukan: ${routeFile}`
+    );
+  }
+});

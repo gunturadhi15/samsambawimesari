@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 import { Clock, MapPin, MessageCircle } from "lucide-react";
 import { BUSINESS_INFO } from "@/data/business";
 import { getSiteCopy } from "@/data/i18n";
@@ -44,44 +45,44 @@ export function Footer() {
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm text-[#F8F3E9]/80">
               <li>
-                <a
-                  href="#beranda"
+                <Link
+                  href="/"
                   className="rounded-sm transition-colors hover:text-[#C6A15B] focus-visible:outline-[#C6A15B]"
                 >
                   {copy.nav.beranda}
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="#menu"
+                <Link
+                  href="/menu"
                   className="rounded-sm transition-colors hover:text-[#C6A15B] focus-visible:outline-[#C6A15B]"
                 >
                   {copy.nav.menu}
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="#tentang-kami"
+                <Link
+                  href="/tentang-kami"
                   className="rounded-sm transition-colors hover:text-[#C6A15B] focus-visible:outline-[#C6A15B]"
                 >
                   {copy.nav.tentang}
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="#cara-pesan"
+                <Link
+                  href="/#cara-pesan"
                   className="rounded-sm transition-colors hover:text-[#C6A15B] focus-visible:outline-[#C6A15B]"
                 >
                   Cara Pemesanan
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="#lokasi"
+                <Link
+                  href="/lokasi"
                   className="rounded-sm transition-colors hover:text-[#C6A15B] focus-visible:outline-[#C6A15B]"
                 >
                   {copy.nav.lokasi}
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
