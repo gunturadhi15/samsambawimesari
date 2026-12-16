@@ -104,6 +104,14 @@ test("integritas aset galeri, gambar pendukung, info bisnis, dan kamus i18n", ()
     "62" + BUSINESS_INFO.contact.whatsappLocal.replace(/^0/, ""),
     BUSINESS_INFO.contact.whatsappInternational
   );
+  assert.equal(
+    BUSINESS_INFO.contact.instagramUrl,
+    "https://www.instagram.com/samsamgulingbawimesari?bqrl=MWJxazN5enJucXhtdQ=="
+  );
+  assert.equal(
+    BUSINESS_INFO.contact.instagramHandle,
+    "@samsamgulingbawimesari"
+  );
 
   const copyId = getSiteCopy("id");
   const copyFallback = getSiteCopy("en");

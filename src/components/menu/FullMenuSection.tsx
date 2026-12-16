@@ -97,12 +97,7 @@ export function FullMenuSection() {
 
             <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
               {makanan.map((item) => (
-                <MenuCard
-                  key={item.id}
-                  item={item}
-                  showIngredients
-                  variant="compact"
-                />
+                <MenuCard key={item.id} item={item} showIngredients />
               ))}
             </div>
           </div>
@@ -136,7 +131,6 @@ export function FullMenuSection() {
                   key={item.id}
                   item={item}
                   showIngredients={false}
-                  variant="compact"
                 />
               ))}
             </div>

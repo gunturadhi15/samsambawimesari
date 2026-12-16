@@ -4,6 +4,7 @@ import { BUSINESS_INFO } from "@/data/business";
 import { getSiteCopy } from "@/data/i18n";
 import { buildWhatsAppDirectUrl } from "@/lib/whatsapp";
 import { BrandEmblem } from "@/components/ui/BalineseOrnament";
+import { InstagramIcon } from "@/components/ui/SocialIcons";
 
 const copy = getSiteCopy("id");
 
@@ -117,6 +118,17 @@ export function Footer() {
                   className="rounded-sm underline decoration-[#C6A15B]/50 underline-offset-4 transition-colors hover:text-[#C6A15B] focus-visible:outline-[#C6A15B]"
                 >
                   WhatsApp: {BUSINESS_INFO.contact.whatsappLocal}
+                </a>
+              </li>
+              <li className="flex items-start gap-2.5">
+                <InstagramIcon className="mt-0.5 h-4 w-4 shrink-0 text-[#C6A15B]" />
+                <a
+                  href={BUSINESS_INFO.contact.instagramUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-sm underline decoration-[#C6A15B]/50 underline-offset-4 transition-colors hover:text-[#C6A15B] focus-visible:outline-[#C6A15B]"
+                >
+                  Instagram: {BUSINESS_INFO.contact.instagramHandle}
                 </a>
               </li>
             </ul>

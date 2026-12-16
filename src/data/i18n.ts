@@ -25,12 +25,6 @@ export const siteCopy = {
       ctaOrder: "Pesan Sekarang",
       openHoursLabel: "Jam Buka",
     },
-    featured: {
-      heading: "Menu Pilihan",
-      subheading:
-        "Tiga sajian utama Samsam Guling dengan rincian harga jelas dan siap dipesan langsung ke WhatsApp.",
-      seeAll: "Lihat Semua Menu",
-    },
     about: {
       heading: "Cita Rasa Kuliner Tradisional Bali",
       lead: "Samsam Guling Bawi Mesari menghadirkan sajian samsam guling khas Bali di kawasan Renon, Denpasar Selatan—disiapkan untuk Anda yang menginginkan kelezatan kulit renyah, daging berbumbu, dan pelengkap autentik dalam satu porsi.",

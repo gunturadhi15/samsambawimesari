@@ -15,6 +15,7 @@ export function LocalBusinessJsonLd() {
     url: siteUrl,
     image: `${siteUrl}/assets/hero/hero-samsam-guling.webp`,
     telephone: `+${BUSINESS_INFO.contact.whatsappInternational}`,
+    sameAs: [BUSINESS_INFO.contact.instagramUrl],
     servesCuisine: "Balinese",
     address: {
       "@type": "PostalAddress",

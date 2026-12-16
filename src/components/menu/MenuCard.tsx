@@ -14,68 +14,46 @@ const copy = getSiteCopy("id");
 type MenuCardProps = {
   item: MenuItem;
   showIngredients?: boolean;
-  variant?: "vertical" | "compact";
 };
 
-export function MenuCard({
-  item,
-  showIngredients = true,
-  variant = "vertical",
-}: MenuCardProps) {
+export function MenuCard({ item, showIngredients = true }: MenuCardProps) {
   const { isHydrated, addItem, incrementItem, decrementItem, getItemQuantity } =
     useCart();
 
   const quantity = isHydrated ? getItemQuantity(item.id) : 0;
   const isAvailable = item.available;
-  const isCompact = variant === "compact";
   const unitPrice = getConfirmedUnitPrice(item);
   const isAtMaxQuantity = quantity >= MAX_ITEM_QUANTITY;
 
   return (
     <article
-      className={`group flex overflow-hidden rounded-2xl border bg-white transition-shadow duration-200 ${
-        isCompact ? "flex-col sm:flex-row" : "flex-col"
-      } ${
+      className={`group flex flex-col overflow-hidden rounded-2xl border bg-white transition-shadow duration-200 sm:flex-row ${
         isAvailable
           ? "border-[#30231E]/10 shadow-xs hover:shadow-md"
           : "border-[#30231E]/10 bg-white/80 opacity-85"
       }`}
     >
       {/* Foto Produk dengan Rasio Tetap (Mencegah Layout Shift) */}
-      <div
-        className={`relative shrink-0 overflow-hidden bg-[#EFE7D8] ${
-          isCompact
-            ? "aspect-[4/3] w-full sm:aspect-auto sm:w-44 md:w-48"
-            : "aspect-[4/3] w-full"
-        }`}
-      >
+      <div className="relative aspect-[4/3] w-full shrink-0 overflow-hidden bg-[#EFE7D8] sm:aspect-auto sm:w-44 md:w-48">
         <Image
           src={item.image}
           alt={item.imageAlt}
           width={1152}
           height={864}
           loading="lazy"
-          sizes={
-            isCompact
-              ? "(max-width: 640px) 100vw, 192px"
-              : "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-          }
+          sizes="(max-width: 640px) 100vw, 192px"
           className={`h-full w-full object-cover transition-transform duration-300 ${
             isAvailable ? "group-hover:scale-[1.03]" : "grayscale-[35%]"
           }`}
         />
 
-        <div className="absolute left-3 top-3 flex flex-wrap gap-1.5">
-          {!isAvailable ? (
+        {!isAvailable ? (
+          <div className="absolute left-3 top-3 flex flex-wrap gap-1.5">
             <span className="rounded-full bg-[#30231E] px-3 py-1 text-xs font-semibold text-white shadow-xs">
               {copy.menuSection.unavailable}
             </span>
-          ) : item.featured && !isCompact ? (
-            <span className="rounded-full bg-[#30231E]/85 px-3 py-1 text-xs font-medium text-[#F8F3E9] backdrop-blur-xs">
-              Pilihan Favorit
-            </span>
-          ) : null}
-        </div>
+          </div>
+        ) : null}
       </div>
 
       {/* Detail Produk */}

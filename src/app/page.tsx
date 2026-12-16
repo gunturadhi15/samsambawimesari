@@ -3,7 +3,6 @@ import { MotionProvider } from "@/components/layout/MotionProvider";
 import { Navbar } from "@/components/navigation/Navbar";
 import { HeroSection } from "@/components/hero/HeroSection";
 import { QuickInfoStrip } from "@/components/layout/QuickInfoStrip";
-import { FeaturedMenuSection } from "@/components/menu/FeaturedMenuSection";
 import { AboutSection } from "@/components/about/AboutSection";
 import { FullMenuSection } from "@/components/menu/FullMenuSection";
 import { GallerySection } from "@/components/gallery/GallerySection";
@@ -29,7 +28,6 @@ export default function HomePage() {
         <main id="main-content" className="flex-1">
           <HeroSection />
           <QuickInfoStrip />
-          <FeaturedMenuSection />
           <AboutSection />
           <FullMenuSection />
           <GallerySection />

@@ -4,6 +4,7 @@ import { BUSINESS_INFO } from "@/data/business";
 import { getSiteCopy } from "@/data/i18n";
 import { buildWhatsAppDirectUrl } from "@/lib/whatsapp";
 import { BalineseDivider } from "@/components/ui/BalineseOrnament";
+import { InstagramIcon } from "@/components/ui/SocialIcons";
 
 const copy = getSiteCopy("id");
 
@@ -84,6 +85,23 @@ export function LocationSection() {
                   <p className="mt-1 text-sm font-medium text-[#5C4940]">
                     {BUSINESS_INFO.contact.whatsappLocal}
                   </p>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-3.5">
+                <InstagramIcon className="mt-0.5 h-5 w-5 shrink-0 text-[#A94432]" />
+                <div>
+                  <p className="text-sm font-semibold text-[#30231E]">
+                    Instagram
+                  </p>
+                  <a
+                    href={BUSINESS_INFO.contact.instagramUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-1 inline-block text-sm font-medium text-[#5C4940] underline decoration-[#A94432]/40 underline-offset-4 transition-colors hover:text-[#A94432]"
+                  >
+                    {BUSINESS_INFO.contact.instagramHandle}
+                  </a>
                 </div>
               </div>
             </div>

@@ -21,6 +21,9 @@ export const BUSINESS_INFO = {
     whatsappLocal: "087761614272",
     /** Format internasional tanpa tanda '+' atau spasi untuk tautan wa.me */
     whatsappInternational: "6287761614272",
+    instagramHandle: "@samsamgulingbawimesari",
+    instagramUrl:
+      "https://www.instagram.com/samsamgulingbawimesari?bqrl=MWJxazN5enJucXhtdQ==",
   },
   hours: {
     openDays: "Senin–Sabtu",

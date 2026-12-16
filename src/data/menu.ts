@@ -29,7 +29,6 @@ export type MenuItem = {
   ingredientsVerified?: boolean;
   image: string;
   imageAlt: string;
-  featured?: boolean;
   available: boolean;
 };
 
@@ -58,7 +57,6 @@ export const menuItems: MenuItem[] = [
     image: "/assets/menu/menu-porsi-biasa.webp",
     imageAlt:
       "Ilustrasi sajian Porsi Biasa Samsam Guling dengan nasi putih, daging samsam, babi balah, sayur, kulit renyah, dan sambal mbe",
-    featured: true,
     available: true,
   },
   {
@@ -85,7 +83,6 @@ export const menuItems: MenuItem[] = [
     image: "/assets/menu/menu-porsi-komplit.webp",
     imageAlt:
       "Ilustrasi sajian Porsi Komplit Samsam Guling lengkap dengan sate, urutan, kulit renyah, sambal mbe, dan mangkuk kuah",
-    featured: true,
     available: true,
   },
   {
@@ -113,7 +110,6 @@ export const menuItems: MenuItem[] = [
     image: "/assets/menu/menu-porsi-pisah.webp",
     imageAlt:
       "Ilustrasi sajian Porsi Pisah Samsam Guling dengan nasi putih terpisah, kuah balung, kerupuk kulit, sate, dan urutan",
-    featured: true,
     available: true,
   },
   {
@@ -128,7 +124,6 @@ export const menuItems: MenuItem[] = [
     ingredientsVerified: true,
     image: "/assets/menu/menu-nasi-putih.webp",
     imageAlt: "Ilustrasi semangkuk nasi putih hangat beralas daun pisang",
-    featured: false,
     available: true,
   },
 
@@ -147,7 +142,6 @@ export const menuItems: MenuItem[] = [
       "Minuman temulawak dingin yang menyegarkan untuk menemani hidangan gurih khas Bali.",
     image: "/assets/menu/menu-es-temulawak.webp",
     imageAlt: "Ilustrasi segelas Es Temulawak dingin dengan es batu",
-    featured: false,
     available: true,
   },
   {
@@ -160,7 +154,6 @@ export const menuItems: MenuItem[] = [
       "Teh melati kemasan botol dingin disajikan dengan gelas berisi es batu.",
     image: "/assets/menu/menu-es-teh-botol.webp",
     imageAlt: "Ilustrasi Es Teh Botol dingin dengan gelas berisi es batu",
-    featured: false,
     available: true,
   },
   {
@@ -173,7 +166,6 @@ export const menuItems: MenuItem[] = [
       "Teh seduh dingin manis yang ringan dan pas dinikmati bersama samsam guling.",
     image: "/assets/menu/menu-es-teh.webp",
     imageAlt: "Ilustrasi segelas Es Teh manis dingin",
-    featured: false,
     available: true,
   },
   {
@@ -186,7 +178,6 @@ export const menuItems: MenuItem[] = [
       "Perasan jeruk segar dingin yang asam-manis dan membantu menyeimbangkan rasa gurih.",
     image: "/assets/menu/menu-es-jeruk.webp",
     imageAlt: "Ilustrasi segelas Es Jeruk peras segar dengan es batu",
-    featured: false,
     available: true,
   },
   {
@@ -198,7 +189,6 @@ export const menuItems: MenuItem[] = [
     description: "Minuman bersoda dingin yang menyegarkan.",
     image: "/assets/menu/menu-coca-cola.webp",
     imageAlt: "Ilustrasi Coca-Cola dingin dengan gelas berisi es batu",
-    featured: false,
     available: true,
   },
 ];
