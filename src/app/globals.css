@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-terracotta: #A94432;
+  --color-terracotta-dark: #8C3526;
+  --color-ivory: #F8F3E9;
+  --color-sand: #EFE7D8;
+  --color-gold: #C6A15B;
+  --color-gold-deep: #8A6525;
+  --color-brown: #30231E;
+  --color-brown-muted: #5C4940;
+  --color-white: #FFFFFF;
+
+  --font-serif: var(--font-fraunces), Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F8F3E9;
+    color: #30231E;
+    overflow-x: clip;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    background-color: #F8F3E9;
+    color: #30231E;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  /* Pastikan section target sticky header memiliki jarak aman saat scroll anchor */
+  section[id] {
+    scroll-margin-top: 5.5rem;
+  }
+
+  :focus-visible {
+    outline: 2px solid #A94432;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
