@@ -9,7 +9,7 @@ import { Navbar } from "@/components/navigation/Navbar";
 import { Footer } from "@/components/footer/Footer";
 import { CartDrawer } from "@/components/cart/CartDrawer";
 import { FloatingOrderControls } from "@/components/cart/FloatingOrderControls";
-import { getSiteUrl } from "@/lib/site";
+import { sharedOpenGraphBase, siteUrl } from "@/app/shared-metadata";
 
 const fraunces = Fraunces({
   subsets: ["latin"],
@@ -24,8 +24,6 @@ const plusJakartaSans = Plus_Jakarta_Sans({
   display: "swap",
   weight: ["400", "500", "600", "700"],
 });
-
-const siteUrl = getSiteUrl();
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -42,20 +40,10 @@ export const metadata: Metadata = {
     BUSINESS_INFO.address.street,
   ],
   openGraph: {
-    type: "website",
-    locale: "id_ID",
-    url: siteUrl,
-    siteName: BUSINESS_INFO.name,
+    ...sharedOpenGraphBase,
+    url: "/",
     title: `${BUSINESS_INFO.name} — ${BUSINESS_INFO.tagline}`,
     description: `Sajian samsam guling khas Bali dengan kulit renyah, daging berbumbu, dan aneka pelengkap di ${BUSINESS_INFO.address.area}.`,
-    images: [
-      {
-        url: "/assets/hero/hero-samsam-guling.webp",
-        width: 1344,
-        height: 756,
-        alt: `Ilustrasi sajian ${BUSINESS_INFO.name} khas Bali`,
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",

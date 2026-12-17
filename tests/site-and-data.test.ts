@@ -11,11 +11,14 @@ import {
   menuLookup,
   type MenuItem,
 } from "@/data/menu";
+import robots from "@/app/robots";
+import sitemap from "@/app/sitemap";
 import { DEFAULT_SITE_URL, getSiteUrl } from "@/lib/site";
 
 const publicDir = path.resolve(import.meta.dirname, "..", "public");
 
 test("getSiteUrl menormalisasi URL valid dan menolak input kosong/berbahaya", () => {
+  assert.equal(DEFAULT_SITE_URL, "https://www.samsamgulingbawimesari.web.id");
   assert.equal(getSiteUrl(undefined), DEFAULT_SITE_URL);
   assert.equal(getSiteUrl(""), DEFAULT_SITE_URL);
   assert.equal(getSiteUrl("   "), DEFAULT_SITE_URL);
@@ -146,5 +149,33 @@ test("setiap menu navigasi utama memiliki halaman rute Next.js App Router masing
       true,
       `Halaman rute tidak ditemukan: ${routeFile}`
     );
+  }
+});
+
+test("robots dan sitemap menggunakan domain resmi www.samsamgulingbawimesari.web.id", () => {
+  const prevEnv = process.env.NEXT_PUBLIC_SITE_URL;
+  delete process.env.NEXT_PUBLIC_SITE_URL;
+
+  try {
+    const robotsConfig = robots();
+    assert.equal(
+      robotsConfig.sitemap,
+      "https://www.samsamgulingbawimesari.web.id/sitemap.xml"
+    );
+
+    const sitemapEntries = sitemap();
+    assert.deepEqual(
+      sitemapEntries.map((entry) => entry.url),
+      [
+        "https://www.samsamgulingbawimesari.web.id",
+        "https://www.samsamgulingbawimesari.web.id/menu",
+        "https://www.samsamgulingbawimesari.web.id/tentang-kami",
+        "https://www.samsamgulingbawimesari.web.id/lokasi",
+      ]
+    );
+  } finally {
+    if (prevEnv !== undefined) {
+      process.env.NEXT_PUBLIC_SITE_URL = prevEnv;
+    }
   }
 });

@@ -1,4 +1,4 @@
-export const DEFAULT_SITE_URL = "https://samsamgulingbawimesari.vercel.app";
+export const DEFAULT_SITE_URL = "https://www.samsamgulingbawimesari.web.id";
 
 /**
  * Mengambil dan menormalisasi base URL situs dari environment variable.

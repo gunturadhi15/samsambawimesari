@@ -3,14 +3,13 @@ import Link from "next/link";
 import { MapPin, UtensilsCrossed } from "lucide-react";
 import { BUSINESS_INFO } from "@/data/business";
 import { AboutSection } from "@/components/about/AboutSection";
+import { createPageMetadata } from "@/app/shared-metadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
+  path: "/tentang-kami",
   title: "Tentang Kami",
   description: `Mengenal ${BUSINESS_INFO.name} yang berdiri pada ${BUSINESS_INFO.foundedDateLabel} di ${BUSINESS_INFO.address.area} — sajian Samsam Guling krispi dengan bumbu rajang Bali yang medok.`,
-  alternates: {
-    canonical: "/tentang-kami",
-  },
-};
+});
 
 export default function AboutPage() {
   return (
